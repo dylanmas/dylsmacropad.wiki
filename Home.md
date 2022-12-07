@@ -25,9 +25,9 @@ There are 16 keys on the macro pad. Each key is hot-swappable and compatible wit
 * Connecting the ATMega32u4
 * Configuring fuses
 * Uploading the Arduino firmware
-### Using the software
+#### Using the software
 * Connecting and selecting a device
 * Configuring macros
 * Settings overview
-### Contributing
+#### Contributing
 * To be determined...
