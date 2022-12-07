@@ -14,7 +14,7 @@ There are 16 keys on the macro pad. Each key is hot-swappable and compatible wit
 ## Sections
 
 ### Getting started
-#### Building the circuit
+#### [Building the circuit](https://github.com/dylanmas/dylsmacropad/wiki/Building-the-circuit)
 * Bill of materials
 * Making the PCB
 * Assembling the PCB
